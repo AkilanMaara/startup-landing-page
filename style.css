@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #000;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  padding: 13px 12px 0;
+}
+.navbar {
+  background: #ffb400;
+  color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 18px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo { font-size: 14px; font-weight: 700; }
+.nav-links { display: flex; gap: 22px; }
+.nav-links a {
+  color: #000;
+  text-decoration: none;
+  font-size: 12px;
+}
+.intro {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 205px;
+  padding: 28px 18px 10px;
+}
+.intro-text { flex: 1; }
+.intro h1 { font-size: 24px; margin-bottom: 10px; }
+.intro p { font-size: 12px; line-height: 1.35; max-width: 520px; }
+.intro-image { width: 38%; display: flex; justify-content: center; }
+.intro-image img { width: 100%; max-width: 250px; height: 170px; object-fit: contain; object-position: center; }
+.button {
+  display: inline-block;
+  background: #ffb400;
+  border: none;
+  border-radius: 30px;
+  color: #000;
+  font: 700 13px "Montserrat", sans-serif;
+  text-decoration: none;
+  text-align: center;
+  padding: 11px 35px;
+  cursor: pointer;
+}
+.intro .button { margin: 16px 0 0 2px; }
+.contact { padding: 25px 19px 30px; }
+.contact h2 { color: #ffb400; font-size: 24px; margin-bottom: 20px; }
+.contact form { display: flex; flex-direction: column; gap: 14px; }
+.contact input {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: 1px solid #ffb400;
+  border-radius: 30px;
+  padding: 12px 18px;
+  font: 12px "Montserrat", sans-serif;
+}
+.contact input::placeholder { color: #ffb400; opacity: 1; }
+.contact input:focus { outline: none; }
+.two-fields { display: flex; gap: 22px; }
+.contact button { align-self: center; margin-top: 3px; }
+.table-section { padding: 6px 23px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 12px; color: #ffb400; }
+th, td { border: 1px solid #ffb400; padding: 12px 16px; text-align: left; font-weight: 400; }
+th { font-weight: 500; }
+tfoot { background: #ffb400; color: #000; }
+@media (max-width: 600px) {
+  .navbar { padding: 10px; }
+  .nav-links { gap: 10px; }
+  .nav-links a { font-size: 10px; }
+  .intro { flex-direction: column; padding: 24px 10px; }
+  .intro-image { width: 100%; }
+  .two-fields { flex-direction: column; gap: 14px; }
+  .table-section { padding-left: 5px; padding-right: 5px; }
+  th, td { padding: 8px; }
+}
